@@ -19,6 +19,7 @@ Sinh viên: Vi Hồng Mai · MSSV: K235480106049 · Lớp: K59.KTP
 
 **Trao đổi với AI:** em gửi đề bài cho Claude và nhờ làm. Claude đề xuất ý tưởng, luật chơi và soạn prompt trong file [prompt-ai-studio.md](prompt-ai-studio.md).
 Em điền họ tên, mã sinh viên, lớp rồi dán prompt vào AI Studio. Sau đó em nhờ Claude hướng dẫn đưa mã lên GitHub, biên dịch và sửa lỗi.
+![Uploading image.png…]()
 
 ![Trao đổi xây dựng prompt](images/01-y-tuong-prompt.png)
 
@@ -103,11 +104,9 @@ Thiết bị: máy ảo Medium Phone API 37.0 trong Android Studio.
 
 <img src="images/app-dang-choi.png" width="300">
 
-> 📷 Chèn ảnh hộp thoại chiến thắng
+>  "Cách chơi"
+> <img width="397" height="571" alt="image" src="https://github.com/user-attachments/assets/12fc3e28-dbe7-4cba-9321-c6c989e5b4c9" />
 
-<img src="images/app-chien-thang.png" width="300">
-
-> 📷 Chèn ảnh hộp thoại "Cách chơi"
 
 <img src="images/app-cach-choi.png" width="300">
 
