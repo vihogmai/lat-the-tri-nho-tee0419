@@ -1,0 +1,6 @@
+{
+  "name": "Lật Thẻ Trí Nhớ",
+  "description": "Trò chơi lật thẻ tìm cặp hình rèn luyện trí nhớ hoàn toàn offline với 3 cấp độ khó, hiệu ứng lật 3D mượt mà và lưu kỷ lục cá nhân.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
