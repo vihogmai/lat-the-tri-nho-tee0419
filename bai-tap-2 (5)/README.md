@@ -2,7 +2,7 @@
 
 Trò chơi Android lật thẻ tìm cặp giống nhau để rèn trí nhớ, chơi hoàn toàn offline.
 
-> 📷 **Chèn ảnh 1:** ảnh đại diện (màn hình trang chủ của game)
+> ** Ảnh 1:** ảnh đại diện (màn hình trang chủ của game)
 
 <img src="images/app-trang-chu.png" width="300" alt="Trang chủ">
 
@@ -34,15 +34,15 @@ Kỷ lục là ván có ít lượt nhất. Nếu bằng lượt, ván có thờ
 
 ## 4. Giao diện ứng dụng
 
-> 📷 **Chèn ảnh 2:** màn hình đang chơi (có vài thẻ đã lật)
+> **ảnh 2:** màn hình đang chơi (có vài thẻ đã lật)
 
 <img src="images/app-dang-choi.png" width="300" alt="Đang chơi">
 
-> 📷 **Chèn ảnh 3:** hộp thoại chiến thắng (số sao, lượt, thời gian)
+>  **ảnh 3:** hộp thoại chiến thắng (số sao, lượt, thời gian)
 
 <img src="images/app-chien-thang.png" width="300" alt="Chiến thắng">
 
-> 📷 **Chèn ảnh 4:** hộp thoại "Cách chơi"
+> ** ảnh 4:** hộp thoại "Cách chơi"
 
 <img src="images/app-cach-choi.png" width="300" alt="Cách chơi">
 
