@@ -45,6 +45,8 @@ Kỷ lục là ván có ít lượt nhất. Nếu bằng lượt, ván có thờ
 <img src="images/app-chien-thang.png" width="300" alt="Chiến thắng">
 
 > ** ảnh 4:** hộp thoại "Cách chơi"
+<img width="397" height="571" alt="image" src="https://github.com/user-attachments/assets/d5fa7db1-81fb-4d98-8d92-1933dcd67f53" />
+
 
 <img src="images/app-cach-choi.png" width="300" alt="Cách chơi">
 
