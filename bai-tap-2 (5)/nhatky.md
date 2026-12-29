@@ -19,9 +19,6 @@ Sinh viên: Vi Hồng Mai · MSSV: K235480106049 · Lớp: K59.KTP
 
 **Trao đổi với AI:** em gửi đề bài cho Claude và nhờ làm. Claude đề xuất ý tưởng, luật chơi và soạn prompt trong file [prompt-ai-studio.md](prompt-ai-studio.md).
 Em điền họ tên, mã sinh viên, lớp rồi dán prompt vào AI Studio. Sau đó em nhờ Claude hướng dẫn đưa mã lên GitHub, biên dịch và sửa lỗi.
-![Uploading image.png…]()
-
-![Trao đổi xây dựng prompt](images/01-y-tuong-prompt.png)
 
 **Prompt cuối cùng dùng trong AI Studio:**
 
